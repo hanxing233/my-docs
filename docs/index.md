@@ -18,3 +18,5 @@
 ## 站点说明
 
 本站点使用 Material for MkDocs 主题，源文件使用 Markdown 编写，推送到 GitHub 后由 GitHub Actions 自动构建并部署。
+
+本页面用于验证GitHub Actions自动部署。
